@@ -154,7 +154,7 @@ student-placement-prediction/
 ### Clone Repository
 
 ```bash
-git clone <your-repository-url>
+git clone https://github.com/vsambashivareddy2038/student-placement-prediction.git
 ```
 
 ### Install Dependencies
